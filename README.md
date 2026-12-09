@@ -118,5 +118,5 @@ Each script can also be run on its own in DBeaver or pgAdmin, in numbered order.
 
 ## Author
 
-**Shaquille Mburu**, Data Analyst · Nairobi, Kenya
+**Shaquille Mburu**, Data Engineer · Nairobi, Kenya
 GitHub: [@ShaqMK](https://github.com/ShaqMK)
